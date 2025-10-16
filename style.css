@@ -1,0 +1,151 @@
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "League Spartan", sans-serif;
+}
+
+body {
+    max-width: 100vw;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f2f2f2;
+    position: relative;
+    z-index: -3;
+}
+
+.container {
+    width: 1440px;
+    height: 800px;
+    background-color: white;
+    position: relative;
+    z-index: -2;
+    padding: 118px 165px 100px 165px;
+}
+
+.container > img {
+    position: absolute;
+    z-index: -1;
+}
+
+#img1 {
+    left: 0;
+    top: 0;
+}
+
+#img2 {
+    right: 0;
+    bottom: 0;
+}
+
+.top_half {
+    width: 1110px;
+    height: 245px;
+    /* background-color: pink; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 71px;
+}
+
+.top_left {
+    width: 445px;
+}
+
+.top_left > h1 {
+    font-weight: 700;
+    font-size: 56px;
+    line-height: 48px;
+    letter-spacing: -2px;
+    color: #512051;
+    margin-bottom: 16px;
+}
+
+.top_left > p {
+    font-weight: 500;
+    font-size: 19px;
+    line-height: 25px;
+    letter-spacing: -0.63px;
+    color: #927B91;
+}
+
+.top_right {
+    width: 540px;
+    height: 200px;
+    /* background-color: aquamarine; */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.top_right > img {
+width: 445px;
+}
+
+#i2 {
+    align-self: center;
+}
+
+#i3 {
+    align-self: flex-end;
+}
+
+.bottom_half {
+    width: 1110px;
+    height: 266px;
+    /* background-color: pink; */
+    display: flex;
+    justify-content: space-between;
+}
+
+.buyer {
+    width: 350px;
+    height: 234px;
+    background-color: #512051;
+    border-radius: 8px;
+    padding: 40px 32px 35px 32px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+}
+
+.buyer > p {
+    font-weight: 500;
+    font-size: 17px;
+    line-height: 22px;
+    letter-spacing: -0.3px;
+    color: #FFFFFF;
+}
+
+#b2 {
+    align-self: center;
+}
+
+#b3 {
+    align-self: flex-end;
+}
+
+.title {
+    width: 162px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.name > h2 {
+    font-weight: 700;
+    font-size: 17px;
+    color: white;
+    margin-bottom: 4px;
+}
+
+.name > p {
+    font-weight: 400;
+    font-size: 17px;
+    color: #EE69A4;
+}
